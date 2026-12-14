@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t d">
+  <title id="t">RAG Complete Guide</title>
+  <desc id="d">Retrieval-Augmented Generation from basics to advanced, in English, Hindi and Hinglish. Pipeline: documents, chunks, embeddings, vector database, LLM, answer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0a1d"/>
+      <stop offset="1" stop-color="#09090b"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="1" r="0.55">
+      <stop offset="0" stop-color="#4f46e5" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity=".2"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity=".07"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#a78bfa"/>
+    </marker>
+    <style>
+      .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "Nirmala UI", "Noto Sans Devanagari", sans-serif; }
+      .mono { font-family: ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace; }
+      .node { fill: #18142e; stroke: #4c3a8a; stroke-width: 1.5; }
+      .label { fill: #e9e5ff; font-size: 15px; font-weight: 600; }
+      .sub { fill: #9d93c7; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#dots)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#glow1)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="398.5" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="1.5"/>
+
+  <!-- Logo -->
+  <g transform="translate(72 64) scale(1.125)">
+    <rect width="64" height="64" rx="14" fill="url(#logo)"/>
+    <rect x="18" y="10" width="24" height="30" rx="4" fill="#fff" opacity=".45"/>
+    <rect x="12" y="15" width="24" height="30" rx="4" fill="#fff"/>
+    <path d="M17 23h14M17 29h14M17 35h9" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round"/>
+    <path d="M36 33h14a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-5l-6 5v-5h-3a5 5 0 0 1-5-5v-8a5 5 0 0 1 5-5z" fill="#1e1b4b" stroke="#fff" stroke-width="2"/>
+    <path d="M43 36.5l1.6 3.4 3.4 1.6-3.4 1.6-1.6 3.4-1.6-3.4-3.4-1.6 3.4-1.6z" fill="#c4b5fd"/>
+  </g>
+
+  <!-- Headline -->
+  <text x="72" y="196" class="sans" font-size="60" font-weight="800" letter-spacing="-1.5" fill="url(#title)">RAG Complete Guide</text>
+  <text x="74" y="236" class="sans" font-size="21" fill="#bdb4e6">Retrieval-Augmented Generation, from basics to advanced</text>
+
+  <!-- Language chips -->
+  <g class="sans" font-size="15" font-weight="600">
+    <rect x="72" y="268" width="96" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#8b5cf6" stroke-opacity=".6"/>
+    <text x="120" y="290" text-anchor="middle" fill="#e9e5ff">English</text>
+    <rect x="180" y="268" width="84" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#8b5cf6" stroke-opacity=".6"/>
+    <text x="222" y="290" text-anchor="middle" fill="#e9e5ff">हिन्दी</text>
+    <rect x="276" y="268" width="104" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#8b5cf6" stroke-opacity=".6"/>
+    <text x="328" y="290" text-anchor="middle" fill="#e9e5ff">Hinglish</text>
+  </g>
+  <text x="72" y="346" class="mono" font-size="14" fill="#7d74a8">13 topics · pipelines · vector DBs · frameworks · evaluation · production</text>
+
+  <!-- Pipeline: retrieve (top row) feeds generate (bottom row) -->
+  <g class="sans">
+    <path d="M806 112H1188" stroke="url(#flow)" stroke-width="2" stroke-dasharray="6 8" fill="none"/>
+    <path d="M1188 112V250" stroke="#8b5cf6" stroke-opacity=".5" stroke-width="2" stroke-dasharray="6 8" fill="none"/>
+
+    <g transform="translate(736 72)">
+      <rect class="node" width="140" height="80" rx="14"/>
+      <rect x="20" y="18" width="22" height="28" rx="3" fill="#8b5cf6" opacity=".45"/>
+      <rect x="26" y="24" width="22" height="28" rx="3" fill="#a78bfa"/>
+      <text x="58" y="38" class="label">Docs</text>
+      <text x="58" y="56" class="sub">PDF · web · DB</text>
+    </g>
+    <g transform="translate(916 72)">
+      <rect class="node" width="140" height="80" rx="14"/>
+      <g fill="#a78bfa">
+        <rect x="18" y="22" width="9" height="9" rx="2"/><rect x="30" y="22" width="9" height="9" rx="2" opacity=".7"/>
+        <rect x="18" y="34" width="9" height="9" rx="2" opacity=".7"/><rect x="30" y="34" width="9" height="9" rx="2"/>
+      </g>
+      <text x="50" y="38" class="label">Embed</text>
+      <text x="50" y="56" class="sub">chunk → vector</text>
+    </g>
+    <g transform="translate(1096 72)">
+      <rect class="node" width="140" height="80" rx="14"/>
+      <g fill="none" stroke="#a78bfa" stroke-width="2.5">
+        <ellipse cx="31" cy="24" rx="12" ry="4.5"/>
+        <path d="M19 24v20c0 2.5 5.4 4.5 12 4.5s12-2 12-4.5V24M19 34c0 2.5 5.4 4.5 12 4.5s12-2 12-4.5"/>
+      </g>
+      <text x="52" y="38" class="label">Vector DB</text>
+      <text x="52" y="56" class="sub">top-k search</text>
+    </g>
+
+    <path d="M1096 290H1076" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M916 290H896" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <g transform="translate(1096 250)">
+      <rect class="node" width="140" height="80" rx="14"/>
+      <circle cx="30" cy="34" r="11" fill="none" stroke="#a78bfa" stroke-width="2.5"/>
+      <path d="M38 42l8 8" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="56" y="38" class="label">Retrieve</text>
+      <text x="56" y="56" class="sub">+ re-rank</text>
+    </g>
+    <g transform="translate(916 250)">
+      <rect class="node" width="140" height="80" rx="14" stroke="#8b5cf6" stroke-width="2"/>
+      <path d="M31 20l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#c4b5fd"/>
+      <text x="52" y="38" class="label">LLM</text>
+      <text x="52" y="56" class="sub">+ context</text>
+    </g>
+    <g transform="translate(736 250)">
+      <rect width="140" height="80" rx="14" fill="#8b5cf6"/>
+      <path d="M20 24h26a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-14l-8 6v-6h-4a4 4 0 0 1-4-4V28a4 4 0 0 1 4-4z" fill="#fff"/>
+      <text x="62" y="38" fill="#fff" font-size="15" font-weight="700">Answer</text>
+      <text x="62" y="56" fill="#ede9fe" font-size="12">grounded</text>
+    </g>
+  </g>
+</svg>

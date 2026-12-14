@@ -1,3 +1,5 @@
+![RAG Complete Guide: Retrieval-Augmented Generation from basics to advanced, in English, Hindi and Hinglish](assets/banner.svg)
+
 # RAG (Retrieval-Augmented Generation) — Complete Guide
 
 A comprehensive deep-dive into RAG, compiled from IBM, Microsoft, AWS, Google Cloud, Salesforce, academic papers, and technical blogs.
