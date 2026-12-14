@@ -12,7 +12,6 @@
     "typecheck": "tsc --noEmit",
     "test:unit": "vitest run",
     "test:unit:watch": "vitest",
-    
     "test:integration": "echo \"Configure integration test runner here (e.g. Playwright, Cypress)\"",
     "test:e2e": "echo \"Configure e2e test runner here (e.g. Playwright, Cypress)\"",
     "prepare": "husky"
@@ -20,6 +19,7 @@
   "dependencies": {
     "cmdk": "^1.1.1",
     "lucide-react": "^1.91.0",
+    "mermaid": "^12.4.1",
     "next": "16.3.3",
     "react": "19.2.8",
     "react-dom": "19.2.8",
